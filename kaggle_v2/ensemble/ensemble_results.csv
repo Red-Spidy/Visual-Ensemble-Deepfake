@@ -1,0 +1,7 @@
+setting,auc,accuracy,balanced_accuracy,threshold,tn,fp,fn,tp,weights
+mesonet,0.9121874999999999,0.7142857142857143,0.7849999999999999,0.542,76,4,76,124,{'mesonet': 1.0}
+xception,0.984875,0.9107142857142857,0.92625,0.701,77,3,22,178,{'xception': 1.0}
+capsnet,0.9445000000000001,0.775,0.83125,0.709,77,3,60,140,{'capsnet': 1.0}
+ensemble (weights + threshold tuned on val),0.9841249999999999,0.7714285714285715,0.8400000000000001,0.789,80,0,64,136,"{'mesonet': np.float64(0.1), 'xception': np.float64(0.55), 'capsnet': np.float64(0.35)}"
+ensemble (equal weights),0.977,0.7285714285714285,0.81,0.748,80,0,76,124,"{'mesonet': 0.3333, 'xception': 0.3333, 'capsnet': 0.3333}"
+minor-project weights 0.45/0.30/0.20 @ 0.46,0.9831249999999999,0.9214285714285714,0.9299999999999999,0.46,76,4,18,182,"{'xception': 0.45, 'capsnet': 0.3, 'mesonet': 0.2}"

@@ -1,0 +1,105 @@
+[{"stream_name":"stderr","time":7.181271562,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.181332252,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.151689826,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.151714411,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.151719222,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.151722709,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.741528251,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.741560685,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.741569218,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.741572056,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.99980292,"data":"TensorFlow 2.21.0 | GPUs: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')] | model: xception | smoke: False\n"}
+,{"stream_name":"stdout","time":40.277469581,"data":"Celeb-DF split identical to v2: yes\n"}
+,{"stream_name":"stdout","time":58.882001433,"data":"{'0.3': {'train': 4, 'val': 3}, '0.4': {'train': 0, 'val': 0}, '0.5': {'train': 0, 'val': 0}, '0.6': {'train': 0, 'val': 0}}\n"}
+,{"stream_name":"stdout","time":58.882036147,"data":"train {('celebdf', 0): {'videos': 273, 'frames': 16380}, ('celebdf', 1): {'videos': 507, 'frames': 16224}, ('dfdc', 0): {'videos': 845, 'frames': 27022}, ('dfdc', 1): {'videos': 1504, 'frames': 23992}}\n"}
+,{"stream_name":"stdout","time":58.882043339,"data":"val {('celebdf', 0): {'videos': 55, 'frames': 5500}, ('celebdf', 1): {'videos': 88, 'frames': 4580}, ('dfdc', 0): {'videos': 253, 'frames': 4047}, ('dfdc', 1): {'videos': 253, 'frames': 4047}}\n"}
+,{"stream_name":"stdout","time":58.882048777,"data":"celeb test {('celebdf', 0): {'videos': 80, 'frames': 8000}, ('celebdf', 1): {'videos': 200, 'frames': 10132}}\n"}
+,{"stream_name":"stderr","time":88.68804594,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":88.688083366,"data":"E0000 00:00:1797882820.276678      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":88.89066855,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":88.890695932,"data":"E0000 00:00:1797882820.276678      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":88.890702197,"data":"\n"}
+,{"stream_name":"stderr","time":88.890706621,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":88.89072871,"data":"E0000 00:00:1797882820.276678      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":89.244004486,"data":"E0000 00:00:1797882820.832944      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":89.448893394,"data":"E0000 00:00:1797882820.832944      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":89.448917286,"data":"\n"}
+,{"stream_name":"stderr","time":89.448921606,"data":"E0000 00:00:1797882820.832944      71 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.090845638,"data":"E0000 00:00:1797882938.679855      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.294939935,"data":"E0000 00:00:1797882938.679855      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.294961998,"data":"\n"}
+,{"stream_name":"stderr","time":207.294966965,"data":"E0000 00:00:1797882938.679855      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.64441058,"data":"E0000 00:00:1797882939.233308      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.848045669,"data":"E0000 00:00:1797882939.233308      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":207.848079964,"data":"\n"}
+,{"stream_name":"stderr","time":207.848085227,"data":"E0000 00:00:1797882939.233308      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":359.97408984,"data":"E0000 00:00:1797883091.563038      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":360.178331233,"data":"E0000 00:00:1797883091.563038      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":360.178352777,"data":"\n"}
+,{"stream_name":"stderr","time":360.178357548,"data":"E0000 00:00:1797883091.563038      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":360.387488758,"data":"E0000 00:00:1797883091.976546      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":360.58942542,"data":"E0000 00:00:1797883091.976546      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":360.589462208,"data":"\n"}
+,{"stream_name":"stderr","time":360.589467163,"data":"E0000 00:00:1797883091.976546      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stdout","time":371.54080087,"data":"\n"}
+,{"stream_name":"stdout","time":371.540839637,"data":"===== xception v2 (before, Celeb-DF only) (video level; val threshold 0.001) =====\n"}
+,{"stream_name":"stdout","time":371.540846585,"data":"celebdf_test     AUC 0.985 | @0.5 acc 0.954 fakes  194/200 reals    73/80 | @val_thr acc 0.804 fakes  200/200 reals    25/80\n"}
+,{"stream_name":"stdout","time":371.541990775,"data":"celebdf_val      AUC 0.993 | @0.5 acc 0.958 fakes    88/88 reals    49/55 | @val_thr acc 0.748 fakes    88/88 reals    19/55\n"}
+,{"stream_name":"stdout","time":371.542776196,"data":"dfdc_part8_val   AUC 0.759 | @0.5 acc 0.508 fakes    4/253 reals  253/253 | @val_thr acc 0.672 fakes  148/253 reals  192/253\n"}
+,{"stream_name":"stdout","time":373.146765579,"data":"Epoch 1/6\n"}
+,{"stream_name":"stderr","time":402.937720113,"data":"E0000 00:00:1797883134.526566      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":403.141926964,"data":"E0000 00:00:1797883134.526566      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":403.141954581,"data":"\n"}
+,{"stream_name":"stderr","time":403.141960481,"data":"E0000 00:00:1797883134.526566      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":411.9638722,"data":"E0000 00:00:1797883143.552856      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":412.166817769,"data":"E0000 00:00:1797883143.552856      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":412.166842688,"data":"\n"}
+,{"stream_name":"stderr","time":412.166849293,"data":"E0000 00:00:1797883143.552856      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":412.205238793,"data":"E0000 00:00:1797883143.794211      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":412.407720681,"data":"E0000 00:00:1797883143.794211      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":412.407749384,"data":"\n"}
+,{"stream_name":"stderr","time":412.407755641,"data":"E0000 00:00:1797883143.794211      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.394425,"data":"E0000 00:00:1797883144.983447      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.596757661,"data":"E0000 00:00:1797883144.983447      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.5967939,"data":"\n"}
+,{"stream_name":"stderr","time":413.596799292,"data":"E0000 00:00:1797883144.983447      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.757947917,"data":"E0000 00:00:1797883145.346919      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.960140985,"data":"E0000 00:00:1797883145.346919      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":413.960166553,"data":"\n"}
+,{"stream_name":"stderr","time":413.960171739,"data":"E0000 00:00:1797883145.346919      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":417.901716137,"data":"E0000 00:00:1797883149.490620      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":418.103976083,"data":"E0000 00:00:1797883149.490620      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":418.103999452,"data":"\n"}
+,{"stream_name":"stderr","time":418.104003386,"data":"E0000 00:00:1797883149.490620      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.176190132,"data":"E0000 00:00:1797884456.765122      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.333066217,"data":"E0000 00:00:1797884456.922118      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.382111802,"data":"E0000 00:00:1797884456.765122      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.382136611,"data":"E0000 00:00:1797884456.922118      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.382141954,"data":"\n"}
+,{"stream_name":"stderr","time":1725.382146104,"data":"E0000 00:00:1797884456.765122      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1725.382150714,"data":"E0000 00:00:1797884456.922118      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1726.215403305,"data":"E0000 00:00:1797884457.804280      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1726.418000601,"data":"E0000 00:00:1797884457.804280      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":1726.418027353,"data":"\n"}
+,{"stream_name":"stderr","time":1726.418031782,"data":"E0000 00:00:1797884457.804280      69 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stdout","time":1829.021495004,"data":"2614/2614 - 1456s - 557ms/step - acc: 0.9175 - auc: 0.9776 - loss: 0.1922 - val_acc: 0.8146 - val_auc: 0.9250 - val_loss: 0.6651 - learning_rate: 3.0000e-05\n"}
+,{"stream_name":"stdout","time":1829.022874834,"data":"Epoch 2/6\n"}
+,{"stream_name":"stdout","time":3197.414213758,"data":"2614/2614 - 1368s - 523ms/step - acc: 0.9682 - auc: 0.9958 - loss: 0.0799 - val_acc: 0.7177 - val_auc: 0.8650 - val_loss: 1.4665 - learning_rate: 3.0000e-05\n"}
+,{"stream_name":"stdout","time":3197.415603831,"data":"Epoch 3/6\n"}
+,{"stream_name":"stdout","time":4567.098537781,"data":"2614/2614 - 1370s - 524ms/step - acc: 0.9812 - auc: 0.9982 - loss: 0.0494 - val_acc: 0.7668 - val_auc: 0.8886 - val_loss: 1.2065 - learning_rate: 9.0000e-06\n"}
+,{"stream_name":"stdout","time":4567.300840908,"data":"training: 69.9 min\n"}
+,{"stream_name":"stdout","time":4736.197640334,"data":"\n"}
+,{"stream_name":"stdout","time":4736.197672863,"data":"===== xception v3 (after, Celeb-DF + DFDC) (video level; val threshold 0.848) =====\n"}
+,{"stream_name":"stdout","time":4736.197678948,"data":"celebdf_test     AUC 0.984 | @0.5 acc 0.957 fakes  194/200 reals    74/80 | @val_thr acc 0.864 fakes  164/200 reals    78/80\n"}
+,{"stream_name":"stdout","time":4736.198544438,"data":"celebdf_val      AUC 0.991 | @0.5 acc 0.958 fakes    88/88 reals    49/55 | @val_thr acc 0.944 fakes    84/88 reals    51/55\n"}
+,{"stream_name":"stdout","time":4736.199339306,"data":"dfdc_part8_val   AUC 0.917 | @0.5 acc 0.694 fakes  248/253 reals  103/253 | @val_thr acc 0.844 fakes  218/253 reals  209/253\n"}
+,{"stream_name":"stdout","time":4736.219459831,"data":"Saved: ['xception_v3.keras', 'xception_v3_celebdf_test_videos.csv', 'xception_v3_metrics.json', 'xception_v3_val_videos.csv']\n"}
+,{"stream_name":"stderr","time":4742.431213305,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4742.43124013,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4742.588859872,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4742.58888319,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4743.390722971,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4743.466623576,"data":"[NbConvertApp] Writing 26197 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4745.91361091,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4746.471671795,"data":"[NbConvertApp] Writing 354896 bytes to __results__.html\n"}
+]

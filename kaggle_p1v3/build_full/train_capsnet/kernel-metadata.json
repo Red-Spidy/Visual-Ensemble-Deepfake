@@ -1,0 +1,20 @@
+{
+ "id": "redspidy/deepfake-v3-02-capsnet-celeb-df-dfdc",
+ "title": "Deepfake v3-02 - CapsNet Celeb-DF + DFDC",
+ "code_file": "train_capsnet.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "redspidy/celeb-df-balanced"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "redspidy/deepfake-v3-01-dfdc-face-frames",
+  "redspidy/deepfake-v2-capsnet-identity-split"
+ ],
+ "model_sources": []
+}

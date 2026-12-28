@@ -1,0 +1,19 @@
+{
+ "id": "redspidy/deepfake-v2-ensemble-results-identity-split",
+ "title": "Deepfake v2 - Ensemble results (identity split)",
+ "code_file": "ensemble.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "redspidy/deepfake-v2-mesonet-identity-split",
+  "redspidy/deepfake-v2-xceptionnet-identity-split",
+  "redspidy/deepfake-v2-capsnet-identity-split"
+ ],
+ "model_sources": []
+}

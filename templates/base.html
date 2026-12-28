@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Deepfake Detection System{% endblock %}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">Deepfake Detection System</div>
+        <nav>
+            <a href="/" class="{{ 'active' if page == 'analyze' }}">Analyze</a>
+            <a href="/results" class="{{ 'active' if page == 'results' }}">Results</a>
+        </nav>
+        <span class="badge" title="Set DEEPFAKE_MODEL_VERSION to switch">
+            Models {{ version }} · {{ 'Celeb-DF + DFDC' if version == 'v3' else 'Celeb-DF' }}
+        </span>
+    </header>
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="footer">Models {{ version }} · ensemble {{ ensemble_text }} · InsightFace face crop · threshold {{ threshold }}</footer>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+{
+ "id": "devanshgupta21/deepfake-v3-dfdc-part5-cross-dataset-test",
+ "title": "Deepfake v3 - DFDC part5 cross-dataset test",
+ "code_file": "dfdc_eval.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "anlthms/dfdc-video-faces",
+  "devanshgupta21/deepfake-v2-models-app-code"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

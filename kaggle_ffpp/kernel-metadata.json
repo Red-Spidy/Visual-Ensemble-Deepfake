@@ -1,0 +1,18 @@
+{
+ "id": "devanshgupta21/deepfake-ff-c23-cross-dataset-test",
+ "title": "Deepfake - FF++ C23 cross-dataset test",
+ "code_file": "ffpp_eval.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "xdxd003/ff-c23",
+  "devanshgupta21/deepfake-v2-models-app-code"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

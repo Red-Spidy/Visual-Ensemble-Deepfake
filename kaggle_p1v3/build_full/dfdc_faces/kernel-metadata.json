@@ -1,0 +1,17 @@
+{
+ "id": "redspidy/deepfake-v3-01-dfdc-face-frames",
+ "title": "Deepfake v3-01 - DFDC face frames",
+ "code_file": "dfdc_faces.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "anlthms/dfdc-video-faces"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,209 @@
+{
+ "dataset": "FaceForensics++ C23, paired (original + one fake on the same target video)",
+ "videos_scored": 400,
+ "no_face_found": [],
+ "results": {
+  "mesonet_v2": {
+   "auc": 0.5789500000000001,
+   "auc_95ci": [
+    0.54624625,
+    0.612378125
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.5225,
+   "balanced_accuracy": 0.5225,
+   "fakes_caught": 0.08,
+   "reals_passed": 0.965,
+   "tp": 16,
+   "fn": 184,
+   "tn": 193,
+   "fp": 7,
+   "fakes_caught_by_method": {
+    "Deepfakes": "8/40",
+    "Face2Face": "1/40",
+    "FaceShifter": "1/40",
+    "FaceSwap": "1/40",
+    "NeuralTextures": "5/40"
+   }
+  },
+  "xception_v2": {
+   "auc": 0.5961,
+   "auc_95ci": [
+    0.5592725000000001,
+    0.6337006249999999
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.53,
+   "balanced_accuracy": 0.53,
+   "fakes_caught": 0.07,
+   "reals_passed": 0.99,
+   "tp": 14,
+   "fn": 186,
+   "tn": 198,
+   "fp": 2,
+   "fakes_caught_by_method": {
+    "Deepfakes": "11/40",
+    "Face2Face": "0/40",
+    "FaceShifter": "0/40",
+    "FaceSwap": "0/40",
+    "NeuralTextures": "3/40"
+   }
+  },
+  "capsnet_v2": {
+   "auc": 0.58495,
+   "auc_95ci": [
+    0.5536475,
+    0.616551875
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.54,
+   "balanced_accuracy": 0.54,
+   "fakes_caught": 0.135,
+   "reals_passed": 0.945,
+   "tp": 27,
+   "fn": 173,
+   "tn": 189,
+   "fp": 11,
+   "fakes_caught_by_method": {
+    "Deepfakes": "14/40",
+    "Face2Face": "3/40",
+    "FaceShifter": "5/40",
+    "FaceSwap": "0/40",
+    "NeuralTextures": "5/40"
+   }
+  },
+  "ensemble_v2": {
+   "auc": 0.6124999999999999,
+   "auc_95ci": [
+    0.578995625,
+    0.64591
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.5225,
+   "balanced_accuracy": 0.5225,
+   "fakes_caught": 0.055,
+   "reals_passed": 0.99,
+   "tp": 11,
+   "fn": 189,
+   "tn": 198,
+   "fp": 2,
+   "fakes_caught_by_method": {
+    "Deepfakes": "9/40",
+    "Face2Face": "0/40",
+    "FaceShifter": "0/40",
+    "FaceSwap": "0/40",
+    "NeuralTextures": "2/40"
+   }
+  },
+  "mesonet_v3": {
+   "auc": 0.5605,
+   "auc_95ci": [
+    0.5251750000000001,
+    0.5955262499999999
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.5475,
+   "balanced_accuracy": 0.5475,
+   "fakes_caught": 0.37,
+   "reals_passed": 0.725,
+   "tp": 74,
+   "fn": 126,
+   "tn": 145,
+   "fp": 55,
+   "fakes_caught_by_method": {
+    "Deepfakes": "21/40",
+    "Face2Face": "19/40",
+    "FaceShifter": "7/40",
+    "FaceSwap": "16/40",
+    "NeuralTextures": "11/40"
+   }
+  },
+  "xception_v3": {
+   "auc": 0.574725,
+   "auc_95ci": [
+    0.537919375,
+    0.612003125
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.56,
+   "balanced_accuracy": 0.56,
+   "fakes_caught": 0.395,
+   "reals_passed": 0.725,
+   "tp": 79,
+   "fn": 121,
+   "tn": 145,
+   "fp": 55,
+   "fakes_caught_by_method": {
+    "Deepfakes": "22/40",
+    "Face2Face": "14/40",
+    "FaceShifter": "10/40",
+    "FaceSwap": "26/40",
+    "NeuralTextures": "7/40"
+   }
+  },
+  "capsnet_v3": {
+   "auc": 0.57635,
+   "auc_95ci": [
+    0.5389981249999999,
+    0.6119818749999999
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.5575,
+   "balanced_accuracy": 0.5575,
+   "fakes_caught": 0.41,
+   "reals_passed": 0.705,
+   "tp": 82,
+   "fn": 118,
+   "tn": 141,
+   "fp": 59,
+   "fakes_caught_by_method": {
+    "Deepfakes": "22/40",
+    "Face2Face": "18/40",
+    "FaceShifter": "8/40",
+    "FaceSwap": "18/40",
+    "NeuralTextures": "16/40"
+   }
+  },
+  "ensemble_v3": {
+   "auc": 0.58005,
+   "auc_95ci": [
+    0.5472975,
+    0.6141799999999998
+   ],
+   "threshold": 0.65,
+   "accuracy": 0.57,
+   "balanced_accuracy": 0.5700000000000001,
+   "fakes_caught": 0.255,
+   "reals_passed": 0.885,
+   "tp": 51,
+   "fn": 149,
+   "tn": 177,
+   "fp": 23,
+   "fakes_caught_by_method": {
+    "Deepfakes": "14/40",
+    "Face2Face": "14/40",
+    "FaceShifter": "4/40",
+    "FaceSwap": "16/40",
+    "NeuralTextures": "3/40"
+   }
+  }
+ },
+ "ensemble": {
+  "v2": {
+   "weights": {
+    "xception": 0.55,
+    "capsnet": 0.35,
+    "mesonet": 0.1
+   },
+   "threshold": 0.5
+  },
+  "v3": {
+   "weights": {
+    "xception": 0.5,
+    "capsnet": 0.0,
+    "mesonet": 0.5
+   },
+   "threshold": 0.65
+  }
+ }
+}

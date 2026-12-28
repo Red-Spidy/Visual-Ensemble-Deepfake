@@ -1,0 +1,191 @@
+{% extends 'base.html' %}
+{% block content %}
+        <h1>Analyze a video or image</h1>
+        <p class="lead">The face is found in up to 100 frames, cropped exactly like the training data, and scored by
+            MesoNet, XceptionNet and CapsNet. Each score is the probability that the face is fake.</p>
+
+        <form id="uploadForm">
+            <input type="file" id="mediaFile" name="file" accept="image/*,video/*" required>
+            <button type="submit">Analyze Media</button>
+        </form>
+
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyzing... This may take a few moments for videos.</p>
+        </div>
+
+        <div id="results" class="hidden">
+            <h2>Final Verdict: <span id="finalLabel"></span></h2>
+            <div class="metrics">
+                <div class="metric-box">
+                    <h3>Ensemble P(fake)</h3>
+                    <p id="scoreEnsemble">0.00%</p>
+                </div>
+                <div class="metric-box">
+                    <h3>Xception Net (55%)</h3>
+                    <p id="scoreXception">0.00%</p>
+                </div>
+                <div class="metric-box">
+                    <h3>Capsule Net (35%)</h3>
+                    <p id="scoreCapsnet">0.00%</p>
+                </div>
+                <div class="metric-box">
+                    <h3>MesoNet (10%)</h3>
+                    <p id="scoreMesonet">0.00%</p>
+                </div>
+            </div>
+
+            <p id="framesInfo" class="frames-info"></p>
+
+            <div id="chartBox" class="chart-box hidden">
+                <h3>P(fake) frame by frame (ensemble)</h3>
+                <svg id="frameChart" viewBox="0 0 600 140" preserveAspectRatio="none"></svg>
+                <div class="chart-axis"><span>first frame</span><span>red line = threshold</span><span>last frame</span></div>
+            </div>
+
+            <div id="avSection" class="av-section hidden">
+                <h3>Face and voice check (Phase 2)</h3>
+                <p class="av-verdict">Manipulation: <span id="avVerdict"></span></p>
+                <div class="metrics">
+                    <div class="metric-box">
+                        <h3>Face P(fake)</h3>
+                        <p id="avFace">–</p>
+                    </div>
+                    <div class="metric-box">
+                        <h3>Voice P(fake)</h3>
+                        <p id="avVoice">–</p>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-row"><span class="timeline-label">Face</span><div id="tlFace" class="timeline-bar"></div></div>
+                    <div class="timeline-row"><span class="timeline-label">Voice</span><div id="tlVoice" class="timeline-bar"></div></div>
+                    <div class="timeline-axis"><span>0 s</span><span id="tlEnd"></span></div>
+                </div>
+                <p id="avInfo" class="frames-info"></p>
+            </div>
+
+            <div id="framesGallery" class="frames-gallery">
+                <h3>Faces Extracted & Analyzed</h3>
+                <div id="galleryGrid" class="gallery-grid"></div>
+            </div>
+        </div>
+
+    <script>
+        document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const fileInput = document.getElementById('mediaFile');
+            const loader = document.getElementById('loader');
+            const resultsDiv = document.getElementById('results');
+
+            if (fileInput.files.length === 0) return;
+
+            const formData = new FormData();
+            formData.append('file', fileInput.files[0]);
+
+            loader.classList.remove('hidden');
+            resultsDiv.classList.add('hidden');
+
+            try {
+                const response = await fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+                loader.classList.add('hidden');
+
+                if (data.error) {
+                    alert("Error: " + data.error);
+                    return;
+                }
+
+                const formatPct = (val) => (val * 100).toFixed(2) + '%';
+
+                document.getElementById('finalLabel').innerText = data.label;
+                document.getElementById('finalLabel').style.color = data.label === 'Fake' ? '#e74c3c' : '#2ecc71';
+
+                document.getElementById('scoreEnsemble').innerText = formatPct(data.ensemble);
+                document.getElementById('scoreXception').innerText = formatPct(data.xception);
+                document.getElementById('scoreCapsnet').innerText = formatPct(data.capsnet);
+                document.getElementById('scoreMesonet').innerText = formatPct(data.mesonet);
+
+                document.getElementById('framesInfo').innerText =
+                    `Based on analysis of ${data.frames_analyzed} valid frame(s). Scores are the probability that the face is fake; ` +
+                    `the verdict is Fake when the ensemble score is at least ${formatPct(data.threshold)}.`;
+
+
+                const chartBox = document.getElementById('chartBox');
+                const fs = data.frame_scores || [];
+                if (fs.length > 1) {
+                    const W = 600, H = 140, pad = 6;
+                    const x = i => pad + i * (W - 2 * pad) / (fs.length - 1);
+                    const y = v => H - pad - v * (H - 2 * pad);
+                    const pts = fs.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+                    const thrY = y(data.threshold).toFixed(1);
+                    document.getElementById('frameChart').innerHTML =
+                        `<rect x="0" y="0" width="${W}" height="${H}" class="chart-bg"/>` +
+                        `<line x1="0" x2="${W}" y1="${thrY}" y2="${thrY}" class="chart-thr"/>` +
+                        `<polyline points="${pad},${H - pad} ${pts} ${W - pad},${H - pad}" class="chart-area"/>` +
+                        `<polyline points="${pts}" class="chart-line"/>`;
+                    chartBox.classList.remove('hidden');
+                } else {
+                    chartBox.classList.add('hidden');
+                }
+
+                const avSection = document.getElementById('avSection');
+                avSection.classList.add('hidden');
+                if (data.av && !data.av.error) {
+                    const av = data.av;
+                    const verdict = document.getElementById('avVerdict');
+                    verdict.innerText = av.verdict;
+                    verdict.style.color = av.verdict === 'Real' ? '#2ecc71' : '#e74c3c';
+                    document.getElementById('avFace').innerText = formatPct(av.face_score);
+                    document.getElementById('avVoice').innerText = av.voice_score === null ? 'n/a (no audio)' : formatPct(av.voice_score);
+                    for (const [mod, id] of [['face', 'tlFace'], ['voice', 'tlVoice']]) {
+                        const bar = document.getElementById(id);
+                        bar.innerHTML = '';
+                        av.timeline.filter(s => s.modality === mod).forEach(s => {
+                            const seg = document.createElement('div');
+                            seg.className = 'timeline-seg';
+                            seg.style.left = (100 * s.start / av.duration) + '%';
+                            seg.style.width = Math.max(0.8, 100 * (s.end - s.start) / av.duration) + '%';
+                            seg.title = `${mod} fake ${s.start.toFixed(2)}–${s.end.toFixed(2)} s (P=${(s.score * 100).toFixed(0)}%)`;
+                            bar.appendChild(seg);
+                        });
+                    }
+                    document.getElementById('tlEnd').innerText = av.duration.toFixed(1) + ' s';
+                    document.getElementById('avInfo').innerText =
+                        `${av.windows} windows of 0.32 s. Red marks where the face or the voice looks fake. ` +
+                        `Thresholds: face ${formatPct(av.face_threshold)}, voice ${formatPct(av.voice_threshold)}. ${av.note}.`;
+                    avSection.classList.remove('hidden');
+                } else if (data.av && data.av.error) {
+                    document.getElementById('avVerdict').innerText = 'not available (' + data.av.error + ')';
+                    document.getElementById('avVerdict').style.color = '#7f8c8d';
+                    for (const id of ['avFace', 'avVoice']) document.getElementById(id).innerText = '–';
+                    for (const id of ['tlFace', 'tlVoice']) document.getElementById(id).innerHTML = '';
+                    document.getElementById('tlEnd').innerText = '';
+                    document.getElementById('avInfo').innerText = '';
+                    avSection.classList.remove('hidden');
+                }
+
+                const galleryGrid = document.getElementById('galleryGrid');
+                galleryGrid.innerHTML = '';
+                if (data.frames_base64 && data.frames_base64.length > 0) {
+                    data.frames_base64.forEach(base64Str => {
+                        const img = document.createElement('img');
+                        img.src = "data:image/jpeg;base64," + base64Str;
+                        galleryGrid.appendChild(img);
+                    });
+                }
+
+                resultsDiv.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Error:", error);
+                alert("An error occurred during processing.");
+                loader.classList.add('hidden');
+            }
+        });
+    </script>
+{% endblock %}

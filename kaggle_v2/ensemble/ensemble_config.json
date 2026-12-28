@@ -1,0 +1,26 @@
+{
+ "weights": {
+  "mesonet": 0.1,
+  "xception": 0.55,
+  "capsnet": 0.35
+ },
+ "threshold": 0.789,
+ "score_means": "probability of FAKE",
+ "models": [
+  "mesonet",
+  "xception",
+  "capsnet"
+ ],
+ "val_video_auc": 0.9960743801652893,
+ "test": {
+  "setting": "ensemble (weights + threshold tuned on val)",
+  "auc": 0.9841249999999999,
+  "accuracy": 0.7714285714285715,
+  "balanced_accuracy": 0.8400000000000001,
+  "threshold": 0.789,
+  "tn": 80,
+  "fp": 0,
+  "fn": 64,
+  "tp": 136
+ }
+}

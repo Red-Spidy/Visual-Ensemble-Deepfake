@@ -1,0 +1,56 @@
+[{"stream_name":"stderr","time":7.932245882,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.932289381,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.930888784,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.930925679,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.930930662,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.930935117,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.53911911,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.53914988,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.539156183,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.539160644,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":35.363119846000004,"data":"TensorFlow 2.21.0 | GPUs: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')] | model: mesonet | smoke: False\n"}
+,{"stream_name":"stdout","time":39.844744362,"data":"Celeb-DF split identical to v2: yes\n"}
+,{"stream_name":"stdout","time":57.823011346,"data":"{'0.3': {'train': 4, 'val': 3}, '0.4': {'train': 0, 'val': 0}, '0.5': {'train': 0, 'val': 0}, '0.6': {'train': 0, 'val': 0}}\n"}
+,{"stream_name":"stdout","time":57.823056066,"data":"train {('celebdf', 0): {'videos': 273, 'frames': 16380}, ('celebdf', 1): {'videos': 507, 'frames': 16224}, ('dfdc', 0): {'videos': 845, 'frames': 27022}, ('dfdc', 1): {'videos': 1504, 'frames': 23992}}\n"}
+,{"stream_name":"stdout","time":57.823065129,"data":"val {('celebdf', 0): {'videos': 55, 'frames': 5500}, ('celebdf', 1): {'videos': 88, 'frames': 4580}, ('dfdc', 0): {'videos': 253, 'frames': 4047}, ('dfdc', 1): {'videos': 253, 'frames': 4047}}\n"}
+,{"stream_name":"stdout","time":57.823070759,"data":"celeb test {('celebdf', 0): {'videos': 80, 'frames': 8000}, ('celebdf', 1): {'videos': 200, 'frames': 10132}}\n"}
+,{"stream_name":"stdout","time":269.201166873,"data":"\n"}
+,{"stream_name":"stdout","time":269.201224281,"data":"===== mesonet v2 (before, Celeb-DF only) (video level; val threshold 0.114) =====\n"}
+,{"stream_name":"stdout","time":269.201230938,"data":"celebdf_test     AUC 0.912 | @0.5 acc 0.739 fakes  132/200 reals    75/80 | @val_thr acc 0.868 fakes  189/200 reals    54/80\n"}
+,{"stream_name":"stdout","time":269.201572149,"data":"celebdf_val      AUC 0.944 | @0.5 acc 0.860 fakes    76/88 reals    47/55 | @val_thr acc 0.818 fakes    87/88 reals    30/55\n"}
+,{"stream_name":"stdout","time":269.202599134,"data":"dfdc_part8_val   AUC 0.782 | @0.5 acc 0.630 fakes   66/253 reals  253/253 | @val_thr acc 0.688 fakes  126/253 reals  222/253\n"}
+,{"stream_name":"stdout","time":270.830132577,"data":"Epoch 1/10\n"}
+,{"stream_name":"stderr","time":276.359316713,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":276.359354985,"data":"E0000 00:00:1797884527.835260      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":276.562118193,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":276.562159391,"data":"E0000 00:00:1797884527.835260      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stderr","time":276.562163677,"data":"\n"}
+,{"stream_name":"stderr","time":276.562166098,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":276.562168863,"data":"E0000 00:00:1797884527.835260      70 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.\n"}
+,{"stream_name":"stdout","time":569.360680634,"data":"2614/2614 - 299s - 114ms/step - acc: 0.6938 - auc: 0.7574 - loss: 0.5865 - val_acc: 0.7588 - val_auc: 0.8629 - val_loss: 0.4998 - learning_rate: 2.0000e-04\n"}
+,{"stream_name":"stdout","time":569.362062871,"data":"Epoch 2/10\n"}
+,{"stream_name":"stdout","time":642.28314006,"data":"2614/2614 - 73s - 28ms/step - acc: 0.7337 - auc: 0.8080 - loss: 0.5246 - val_acc: 0.7634 - val_auc: 0.8522 - val_loss: 0.5046 - learning_rate: 2.0000e-04\n"}
+,{"stream_name":"stdout","time":642.284050749,"data":"Epoch 3/10\n"}
+,{"stream_name":"stdout","time":716.766050571,"data":"2614/2614 - 74s - 28ms/step - acc: 0.7524 - auc: 0.8323 - loss: 0.4952 - val_acc: 0.7736 - val_auc: 0.8689 - val_loss: 0.4760 - learning_rate: 6.0000e-05\n"}
+,{"stream_name":"stdout","time":716.767052571,"data":"Epoch 4/10\n"}
+,{"stream_name":"stdout","time":791.742877878,"data":"2614/2614 - 75s - 29ms/step - acc: 0.7586 - auc: 0.8396 - loss: 0.4866 - val_acc: 0.7813 - val_auc: 0.8783 - val_loss: 0.4694 - learning_rate: 6.0000e-05\n"}
+,{"stream_name":"stdout","time":791.74395143,"data":"Epoch 5/10\n"}
+,{"stream_name":"stdout","time":865.908516914,"data":"2614/2614 - 74s - 28ms/step - acc: 0.7643 - auc: 0.8454 - loss: 0.4784 - val_acc: 0.7764 - val_auc: 0.8749 - val_loss: 0.4827 - learning_rate: 6.0000e-05\n"}
+,{"stream_name":"stdout","time":865.909405912,"data":"Epoch 6/10\n"}
+,{"stream_name":"stdout","time":939.787190427,"data":"2614/2614 - 74s - 28ms/step - acc: 0.7684 - auc: 0.8507 - loss: 0.4713 - val_acc: 0.7835 - val_auc: 0.8759 - val_loss: 0.4706 - learning_rate: 1.8000e-05\n"}
+,{"stream_name":"stdout","time":939.920253347,"data":"training: 11.2 min\n"}
+,{"stream_name":"stdout","time":963.536806631,"data":"\n"}
+,{"stream_name":"stdout","time":963.536845286,"data":"===== mesonet v3 (after, Celeb-DF + DFDC) (video level; val threshold 0.519) =====\n"}
+,{"stream_name":"stdout","time":963.536851723,"data":"celebdf_test     AUC 0.936 | @0.5 acc 0.868 fakes  190/200 reals    53/80 | @val_thr acc 0.871 fakes  188/200 reals    56/80\n"}
+,{"stream_name":"stdout","time":963.537621067,"data":"celebdf_val      AUC 0.947 | @0.5 acc 0.853 fakes    83/88 reals    39/55 | @val_thr acc 0.874 fakes    83/88 reals    42/55\n"}
+,{"stream_name":"stdout","time":963.539964565,"data":"dfdc_part8_val   AUC 0.882 | @0.5 acc 0.791 fakes  194/253 reals  206/253 | @val_thr acc 0.794 fakes  184/253 reals  218/253\n"}
+,{"stream_name":"stdout","time":963.56116694,"data":"Saved: ['mesonet_v3.keras', 'mesonet_v3_celebdf_test_videos.csv', 'mesonet_v3_metrics.json', 'mesonet_v3_val_videos.csv']\n"}
+,{"stream_name":"stderr","time":968.972172208,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":968.972209685,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":969.129591257,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":969.129614652,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":969.940122536,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":970.020034599,"data":"[NbConvertApp] Writing 23712 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":972.536275051,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":973.101896817,"data":"[NbConvertApp] Writing 352425 bytes to __results__.html\n"}
+]

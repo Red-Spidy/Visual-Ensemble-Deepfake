@@ -1,0 +1,64 @@
+{
+ "model": "mesonet",
+ "score_means": "probability of FAKE",
+ "val_frame": {
+  "auc": 0.919750198491465,
+  "accuracy": 0.8298611111111112,
+  "balanced_accuracy": 0.827710599444224,
+  "threshold": 0.5,
+  "tn": 4682,
+  "fp": 818,
+  "fn": 897,
+  "tp": 3683
+ },
+ "val_video@0.5": {
+  "auc": 0.9444214876033058,
+  "accuracy": 0.8601398601398601,
+  "balanced_accuracy": 0.8590909090909091,
+  "threshold": 0.5,
+  "tn": 47,
+  "fp": 8,
+  "fn": 12,
+  "tp": 76
+ },
+ "val_video@val_threshold": {
+  "auc": 0.9444214876033058,
+  "accuracy": 0.8671328671328671,
+  "balanced_accuracy": 0.8715909090909091,
+  "threshold": 0.5419999957084656,
+  "tn": 49,
+  "fp": 6,
+  "fn": 13,
+  "tp": 75
+ },
+ "test_frame": {
+  "auc": 0.8883163183478089,
+  "accuracy": 0.7566181336863005,
+  "balanced_accuracy": 0.7744127023292539,
+  "threshold": 0.5,
+  "tn": 7406,
+  "fp": 594,
+  "fn": 3819,
+  "tp": 6313
+ },
+ "test_video@0.5": {
+  "auc": 0.9121874999999999,
+  "accuracy": 0.7392857142857143,
+  "balanced_accuracy": 0.7987500000000001,
+  "threshold": 0.5,
+  "tn": 75,
+  "fp": 5,
+  "fn": 68,
+  "tp": 132
+ },
+ "test_video@val_threshold": {
+  "auc": 0.9121874999999999,
+  "accuracy": 0.7142857142857143,
+  "balanced_accuracy": 0.7849999999999999,
+  "threshold": 0.5419999957084656,
+  "tn": 76,
+  "fp": 4,
+  "fn": 76,
+  "tp": 124
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "dataset": "DFDC part 5 (face-cropped clips), paired: each real video + one fake made from it",
+ "model_version": "v3",
+ "ensemble": {
+  "weights": {
+   "xception": 0.5,
+   "capsnet": 0.0,
+   "mesonet": 0.5
+  },
+  "threshold": 0.65
+ },
+ "videos_selected": 656,
+ "videos_scored": 656,
+ "not_run_yet": 0,
+ "no_face_found": [],
+ "real": 328,
+ "fake": 328,
+ "results": {
+  "mesonet": {
+   "auc": 0.737776992861392,
+   "auc_95ci": [
+    0.6953959231856037,
+    0.7786757324509219
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.6417682926829268,
+   "balanced_accuracy": 0.6417682926829268,
+   "fakes_caught": 0.43597560975609756,
+   "reals_passed": 0.8475609756097561,
+   "tp": 143,
+   "fn": 185,
+   "tn": 278,
+   "fp": 50,
+   "mean_score_real": 0.40882507807052715,
+   "mean_score_fake": 0.5504761681233238
+  },
+  "xception": {
+   "auc": 0.8699806662700773,
+   "auc_95ci": [
+    0.84691938392326,
+    0.8923912942444974
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.6905487804878049,
+   "balanced_accuracy": 0.6905487804878049,
+   "fakes_caught": 0.9634146341463414,
+   "reals_passed": 0.4176829268292683,
+   "tp": 316,
+   "fn": 12,
+   "tn": 137,
+   "fp": 191,
+   "mean_score_real": 0.5349364237783182,
+   "mean_score_fake": 0.8843353762541238
+  },
+  "capsnet": {
+   "auc": 0.7164448245092206,
+   "auc_95ci": [
+    0.6900466147382511,
+    0.7438055379982152
+   ],
+   "threshold": 0.5,
+   "accuracy": 0.6600609756097561,
+   "balanced_accuracy": 0.6600609756097561,
+   "fakes_caught": 0.7408536585365854,
+   "reals_passed": 0.5792682926829268,
+   "tp": 243,
+   "fn": 85,
+   "tn": 190,
+   "fp": 138,
+   "mean_score_real": 0.5222267197308744,
+   "mean_score_fake": 0.721952486033665
+  },
+  "ensemble": {
+   "auc": 0.875827260559191,
+   "auc_95ci": [
+    0.8529795322724569,
+    0.8985848267400357
+   ],
+   "threshold": 0.65,
+   "accuracy": 0.7896341463414634,
+   "balanced_accuracy": 0.7896341463414633,
+   "fakes_caught": 0.7195121951219512,
+   "reals_passed": 0.8597560975609756,
+   "tp": 236,
+   "fn": 92,
+   "tn": 282,
+   "fp": 46,
+   "mean_score_real": 0.47188075092442267,
+   "mean_score_fake": 0.7174057721887238
+  }
+ }
+}

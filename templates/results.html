@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %}Results · Deepfake Detection System{% endblock %}
+{% block content %}
+<h1>Evaluation results</h1>
+<p class="lead">Video-level results on people the models never saw in training. Single models use a threshold of 0.5;
+    the ensemble uses its version's weights and threshold (v2: 0.55/0.35/0.10 at 0.5; v3: XceptionNet + MesoNet
+    0.5/0.5 at 0.65), both fixed on validation videos before any test. "Fakes caught" and "reals passed" count videos. AUC measures how well the scores separate fake from real
+    at any threshold (0.5 = chance, 1.0 = perfect). Every number comes from a Kaggle run.</p>
+
+<div class="version-note">
+    <span><b>v2</b>: trained on Celeb-DF only, split by person.</span>
+    <span><b>v3</b>: continues v2 on Celeb-DF + DFDC (parts 4, 6, 7), with test-set people removed.</span>
+</div>
+
+{% for title, note, rows in datasets %}
+<section class="result-block">
+    <h2>{{ title }}</h2>
+    <p class="note">{{ note }}</p>
+    {% if rows %}
+    <table class="results">
+        <colgroup><col style="width:17%"><col style="width:17%"><col style="width:18%"><col style="width:11%"><col style="width:18.5%"><col style="width:18.5%"></colgroup>
+        <thead>
+            <tr>
+                <th>Version</th><th>Model</th><th>AUC</th><th>Accuracy</th><th>Fakes caught</th><th>Reals passed</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for v, r in rows.items() %}
+            {% for m in ['ensemble', 'xception', 'capsnet', 'mesonet'] if m in r %}
+            <tr class="{{ 'ens' if m == 'ensemble' }} {{ 'first' if loop.first }}">
+                {% if loop.first %}<td rowspan="{{ loop.length }}" class="ver">{{ v }}<small class="n">{{ r._n }}</small></td>{% endif %}
+                <td>{{ names[m] }}</td>
+                <td>{{ '%.3f' % r[m].auc }}{% if r[m].ci %} <small class="ci">[{{ '%.2f' % r[m].ci[0] }}–{{ '%.2f' % r[m].ci[1] }}]</small>{% endif %}</td>
+                <td>{{ '%.1f' % (100 * r[m].accuracy) }}%</td>
+                <td><span class="bar"><i style="width: {{ 100 * r[m].fake_rate }}%" class="fake"></i></span>{{ r[m].fakes }}</td>
+                <td><span class="bar"><i style="width: {{ 100 * r[m].real_rate }}%" class="real"></i></span>{{ r[m].reals }}</td>
+            </tr>
+            {% endfor %}
+            {% endfor %}
+        </tbody>
+    </table>
+    {% if 'v3' not in rows %}<p class="pending">v3 results: training / testing on Kaggle, will appear here.</p>{% endif %}
+    {% else %}
+    <p class="pending">Running on Kaggle; results will appear here.</p>
+    {% endif %}
+</section>
+{% endfor %}
+
+{% if phone %}
+<section class="result-block">
+    <h2>Own phone recordings (real only)</h2>
+    <p class="note">WhatsApp videos recorded by the team: never used for training.</p>
+    <p class="phone"><b>{{ phone.passed }} / {{ phone.n }}</b> called Real by v2 · highest ensemble score {{ '%.3f' % phone.max_score }}</p>
+</section>
+{% endif %}
+{% endblock %}
